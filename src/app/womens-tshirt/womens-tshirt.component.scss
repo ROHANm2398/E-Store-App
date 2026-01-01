@@ -1,0 +1,48 @@
+.main-product-container {
+  display: grid; /* use grid */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2em;
+  padding: 1em;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 0.6em;
+  box-shadow: 3px 1px 14px 0px lightgray;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 480px; /* uniform card height */
+}
+
+.product-image-container {
+  width: 100%;
+  height: 220px; /* uniform image area */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* crop instead of stretch */
+  border-radius: 0.3em;
+}
+
+.product-info {
+  padding: 1em;
+  text-align: center;
+  flex: 1; /* ensures text area fills remaining space */
+}
+
+.product-info h5 {
+  font-weight: 600;
+}
+
+.product-info .product-price {
+  margin: 0.5em 0;
+  font-weight: 400;
+  font-size: 1.2em;
+}

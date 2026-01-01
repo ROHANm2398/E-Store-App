@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - E-Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #017d9e, #45b3e0);
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .about {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .about h2 {
+      color: #017d9e;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .about p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    .team {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+      padding: 1.5rem;
+      text-align: center;
+      width: 250px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      border-radius: 50%;
+      width: 80px;
+      height: 80px;
+      margin-bottom: 1rem;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 0.5rem 0;
+      color: #017d9e;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #017d9e;
+      color: white;
+      margin-top: 3rem;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .team {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>About Us</h1>
+  </header>
+
+  <div class="container">
+    <section class="about">
+      <h2>Welcome to E-Store!</h2>
+      <p>
+        We are passionate about delivering the best online shopping experience. At E-Store, you’ll find a wide variety of quality products, fast delivery, and customer-first service. Our mission is to bring joy and convenience to your fingertips!
+      </p>
+    </section>
+
+    <section class="team">
+      <div class="card">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Founder" />
+        <h3>Rohan Mandavkar</h3>
+        <p>Founder & CEO</p>
+      </div>
+      <div class="card">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Marketing Lead" />
+        <h3>Priya Sharma</h3>
+        <p>Marketing Head</p>
+      </div>
+      <div class="card">
+        <img src="https://randomuser.me/api/portraits/men/68.jpg" alt="Tech Lead" />
+        <h3>Arjun Mehta</h3>
+        <p>Lead Developer</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 E-Store. All rights reserved.
+  </footer>
+
+</body>
+</html>
+

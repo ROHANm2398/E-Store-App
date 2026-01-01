@@ -1,0 +1,22 @@
+<div class="main-product-container">
+  <div *ngFor="let product of products" class="mx-4 p-3 product-card">
+    <div class="product-image-container">
+      <img [src]="'assets/images/' + product.imageUrl" alt="{{ product.productname }}" />
+    </div>
+    <div class="product-info">
+      <h5>
+          <li class="dropdown">
+        <a href="#">{{ product.productname }}</a>
+        <ul class="dropdown-menu">
+                <li><a (click)="addToWishlist(product.productname)" >Add to wishlist</a></li>
+                <li><a href="#">Add to cart</a></li>
+                
+            </ul>
+        </li>
+      </h5>
+       <p class="product-price">{{ product.description}}</p>
+      <p class="product-price">Price{{ product.price | currency }}</p>
+      <p class="product-price">Stock Quantity{{ product.stockQuantity}}</p>
+    </div>
+  </div>
+</div>

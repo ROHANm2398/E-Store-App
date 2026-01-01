@@ -1,0 +1,105 @@
+@import "../../styles.scss";
+
+.filter-container {
+  width: 250px;
+  padding: 1em;
+  margin-top: 3em;
+  background: #fff;
+  border-radius: 0.8em;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.filter-container h3 {
+  text-align: center;
+  margin-bottom: 1.5em;
+  color: #333;
+}
+
+.filter-group {
+  margin-bottom: 1.5em;
+}
+
+.filter-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+  color: #444;
+}
+
+.range-value {
+  margin-top: 0.5em;
+  font-size: 0.9em;
+  text-align: right;
+  color: #555;
+}
+
+/* Sliders */
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, #017d9e, #6a11cb);
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Chrome & Edge Thumb */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #017d9e;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  cursor: grab;
+  transition: background 0.3s;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  background: #025a73;
+}
+
+/* Firefox Thumb */
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background: #017d9e;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  cursor: grab;
+}
+
+/* ------------------------- */
+/* ✅ Responsive Adjustments */
+/* ------------------------- */
+
+/* Tablets (≤ 768px) */
+@media (max-width: 768px) {
+  .filter-container {
+    width: 80%;         /* take most of screen width */
+    margin: 2em auto;   /* center horizontally */
+  }
+}
+
+/* Mobiles (≤ 480px) */
+@media (max-width: 480px) {
+  .filter-container {
+    width: 95%;         /* almost full width */
+    margin: 1.5em auto;
+    padding: 0.8em;     /* reduce padding */
+  }
+
+  .filter-container h3 {
+    font-size: 1.1em;
+    margin-bottom: 1em;
+  }
+
+  .range-value {
+    font-size: 0.8em;
+  }
+}

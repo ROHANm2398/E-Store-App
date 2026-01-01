@@ -1,0 +1,38 @@
+@mixin underline-transition($width) {
+    &::after {
+        content: '';
+        display: block;
+        bottom: 0;
+        left: 0;
+        height: 0.2em;
+        background-color: red;
+        transform: scaleX(0);
+        transition-property: transform;
+        transition-duration: 0.2s;
+    }
+
+    &:hover {
+        &::after {
+            transform: scaleX($width);
+        }
+    }
+}
+
+::ng-deep .cdk-overlay-container {
+    z-index: 9999 !important;
+  }
+  
+  ::ng-deep .cdk-overlay-pane {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 9999 !important;
+  }
+  
+  ::ng-deep .mat-dialog-container {
+    margin: 0 !important;
+    border-radius: 8px;
+    z-index: 9999 !important;
+  }
+  
+  
